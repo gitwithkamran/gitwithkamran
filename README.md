@@ -18,5 +18,5 @@ I build practical, tested tools for e-commerce sellers and explain every concept
 Python · JavaScript/TypeScript · React · Firebase · Gemini API · Claude Code · Playwright · Manim · Excel/Sheets automation · Amazon SP-API concepts
 
 ## 🤝 Work with me
-Open to freelance work on marketplace automation, listing and PPC tooling, and AI assistants for sellers. Reach me through the contact on my YouTube channel.
+Open to freelance work on marketplace automation, listing and PPC tooling, and AI assistants for sellers. Reach me via [webandsell.com](https://webandsell.com), [LinkedIn](https://www.linkedin.com/in/ecommercewithkamran) or my YouTube channel.
 
