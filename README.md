@@ -15,6 +15,9 @@
   <a href="https://github.com/gitwithkamran/listing-doctor"><img src="assets/card-listing-doctor.svg" width="49%" alt="Listing Doctor" /></a>
   <a href="https://github.com/gitwithkamran/carryon-daily"><img src="assets/card-carryon-daily.svg" width="49%" alt="Carry-On Daily" /></a>
   <a href="https://github.com/gitwithkamran/explained-by-kamran"><img src="assets/card-explained-by-kamran.svg" width="49%" alt="Explained by Kamran code" /></a>
+  <a href="https://youtu.be/hcAgDbCXGKE"><img src="assets/card-latest-video.svg" width="49%" alt="Latest video: Git and GitHub for Beginners" /></a>
+</p>
+<p align="center">
   <a href="https://listing-doctor-d9b16.web.app"><img src="https://img.shields.io/badge/%E2%96%B6%20Try%20Listing%20Doctor%20live-e0f2fe?style=for-the-badge&labelColor=ffffff&color=e0f2fe" alt="Try Listing Doctor live" /></a>
 </p>
 
