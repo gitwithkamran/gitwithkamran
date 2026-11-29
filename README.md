@@ -24,7 +24,7 @@
 <img src="assets/h-next.svg" alt="In development" width="100%" />
 
 <p align="center">
-  <img src="assets/card-vqi.svg" width="32%" alt="Video Quality Inspector, coming soon" />
+  <a href="https://github.com/gitwithkamran/video-quality-inspector"><img src="assets/card-vqi.svg" width="32%" alt="Video Quality Inspector v0.1.0" /></a>
   <img src="assets/card-ssi.svg" width="32%" alt="Security Inspector, coming soon" />
   <img src="assets/card-mcp.svg" width="32%" alt="MCP Inspector, coming soon" />
 </p>
