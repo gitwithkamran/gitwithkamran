@@ -9,6 +9,7 @@ Every tool below runs offline. Its README says how it was tested and what it doe
 ## For marketplace sellers
 
 - [listing-doctor-pro](https://github.com/gitwithkamran/listing-doctor-pro): check a whole catalogue CSV against Amazon's 75-character title rule.
+- [ean-why](https://github.com/gitwithkamran/ean-why): why each barcode in a catalogue CSV will be rejected, and what to write instead.
 
 ## For AI coding agents
 
